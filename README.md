@@ -8,12 +8,14 @@ Daily solved Leetcode practice problem will show my learning.
 | ------- |
 | [0128-longest-consecutive-sequence](https://github.com/arpsharma19/Leetcode_Problems/tree/master/0128-longest-consecutive-sequence) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/arpsharma19/Leetcode_Problems/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/arpsharma19/Leetcode_Problems/tree/master/2053-kth-distinct-string-in-an-array) |
 ## Hash Table
 |  |
 | ------- |
 | [0128-longest-consecutive-sequence](https://github.com/arpsharma19/Leetcode_Problems/tree/master/0128-longest-consecutive-sequence) |
 | [0242-valid-anagram](https://github.com/arpsharma19/Leetcode_Problems/tree/master/0242-valid-anagram) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/arpsharma19/Leetcode_Problems/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/arpsharma19/Leetcode_Problems/tree/master/2053-kth-distinct-string-in-an-array) |
 ## Union-Find
 |  |
 | ------- |
@@ -22,6 +24,7 @@ Daily solved Leetcode practice problem will show my learning.
 |  |
 | ------- |
 | [0242-valid-anagram](https://github.com/arpsharma19/Leetcode_Problems/tree/master/0242-valid-anagram) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/arpsharma19/Leetcode_Problems/tree/master/2053-kth-distinct-string-in-an-array) |
 ## Sorting
 |  |
 | ------- |
@@ -38,4 +41,8 @@ Daily solved Leetcode practice problem will show my learning.
 |  |
 | ------- |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/arpsharma19/Leetcode_Problems/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
+## Counting
+|  |
+| ------- |
+| [2053-kth-distinct-string-in-an-array](https://github.com/arpsharma19/Leetcode_Problems/tree/master/2053-kth-distinct-string-in-an-array) |
 <!---LeetCode Topics End-->
