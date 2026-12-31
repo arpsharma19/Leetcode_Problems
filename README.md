@@ -45,4 +45,8 @@ Daily solved Leetcode practice problem will show my learning.
 |  |
 | ------- |
 | [2053-kth-distinct-string-in-an-array](https://github.com/arpsharma19/Leetcode_Problems/tree/master/2053-kth-distinct-string-in-an-array) |
+## Graph Theory
+|  |
+| ------- |
+| [1791-find-center-of-star-graph](https://github.com/arpsharma19/Leetcode_Problems/tree/master/1791-find-center-of-star-graph) |
 <!---LeetCode Topics End-->
