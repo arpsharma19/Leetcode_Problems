@@ -32,6 +32,7 @@ Daily solved Leetcode practice problem will show my learning.
 ## Binary Search
 |  |
 | ------- |
+| [0278-first-bad-version](https://github.com/arpsharma19/Leetcode_Problems/tree/master/0278-first-bad-version) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/arpsharma19/Leetcode_Problems/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 ## Sliding Window
 |  |
@@ -49,4 +50,8 @@ Daily solved Leetcode practice problem will show my learning.
 |  |
 | ------- |
 | [1791-find-center-of-star-graph](https://github.com/arpsharma19/Leetcode_Problems/tree/master/1791-find-center-of-star-graph) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/arpsharma19/Leetcode_Problems/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
